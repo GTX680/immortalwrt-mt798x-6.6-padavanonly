@@ -3,7 +3,7 @@
 # Project ImmortalWrt
 - [ImmortalWrt-mt798x-6.6](https://github.com/padavanonly/immortalwrt-mt798x-6.6)
 
-In this branch, bump the kernel version 6.6.95 to 6.6.13x, and other updates.
+In this branch, bump the kernel version 6.6.95 to 6.6.13x, and other updates
 
 ImmortalWrt is a fork of [OpenWrt](https://openwrt.org), with more packages ported, more devices supported, default optimized profiles and localization modifications for mainland China users.<br/>
 Compared to upstream, we allow to use (non-upstreamable) modifications/hacks to provide better feature/performance/support.
